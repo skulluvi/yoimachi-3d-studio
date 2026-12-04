@@ -1,5 +1,5 @@
 /* YOIMACHI 3D STUDIO — update-safe service worker (v8) */
-const CACHE = 'yoimachi-pwa-v32';
+const CACHE = 'yoimachi-pwa-v33';
 const APP_SHELL = ['./index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './bar_neon.png', './bar_neon_glow.png'];
 
 self.addEventListener('install', event => {
